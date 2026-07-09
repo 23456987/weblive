@@ -7,7 +7,7 @@ function App() {
   return (
     <div className="container">
       <div className="card">
-      <h1>🚀 Welcome to My App Users</h1>
+      <h1>🚀 Welcome to My App Poonam</h1>
         <p>Your first React application is running successfully.</p>
 
         <h2>Counter: {count}</h2>
